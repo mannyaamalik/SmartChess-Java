@@ -57,6 +57,28 @@ src/
 
 ---
 
+## 📁 Project Structure
+
+```
+Java-AI-Chess/
+│
+├── src/
+│   ├── ChessGame.java          # Main game window and game controller
+│   ├── Piece.java              # Chess piece implementation
+│   ├── PieceType.java          # Piece type enumeration
+│   ├── PieceColor.java         # Piece color enumeration
+│
+├── screenshots/
+│   ├── game-board.png
+│   ├── gameplay.png
+│
+├── README.md
+├── LICENSE
+└── .gitignore
+```
+
+---
+
 ## How to Run
 
 Compile
