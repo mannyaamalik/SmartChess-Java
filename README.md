@@ -51,7 +51,8 @@ src/
 
 ## Screenshots
 
-(Add screenshots here)
+<img width="438" height="470" alt="Screenshot 2026-07-25 114700" src="https://github.com/user-attachments/assets/c797f3f5-751d-4cce-bdb8-a96992edfdf7" />
+
 
 ---
 
