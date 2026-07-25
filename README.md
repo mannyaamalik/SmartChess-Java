@@ -53,6 +53,7 @@ src/
 
 <img width="438" height="470" alt="Screenshot 2026-07-25 114700" src="https://github.com/user-attachments/assets/c797f3f5-751d-4cce-bdb8-a96992edfdf7" />
 
+<img width="439" height="474" alt="image" src="https://github.com/user-attachments/assets/ed9d2306-c71f-489c-b52a-04cb774b0b9e" />
 
 ---
 
