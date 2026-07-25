@@ -100,4 +100,4 @@ java Chess
 
 ## 🖊️ Author
 
-Manya Malik
+**Manya Malik**
